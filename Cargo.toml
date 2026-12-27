@@ -26,7 +26,7 @@ serde = "1.0.229"
 regex = "1.13.1"
 
 # GitHub API client
-octocrab = "0.54.1"
+octocrab = "0.55.0"
 
 # File-system notifications (cross-platform)
 notify = "8.2.0"
